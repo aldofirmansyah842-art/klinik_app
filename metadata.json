@@ -1,0 +1,6 @@
+{
+  "name": "Klinik Sehat Android Studio",
+  "description": "Aplikasi klinik berbasis Android dengan dukungan SSO Google Sign-In dan generator project Android Studio sesuai versi komputer laboratorium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
